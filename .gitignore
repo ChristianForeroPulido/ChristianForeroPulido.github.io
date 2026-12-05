@@ -1,0 +1,13 @@
+public/
+resources/_gen/
+.hugo_build.lock
+static/cv.pdf
+cv-latex/*.aux
+cv-latex/*.log
+cv-latex/*.out
+cv-latex/*.fls
+cv-latex/*.fdb_latexmk
+cv-latex/*.xdv
+cv-latex/*.pdf
+.DS_Store
+.obsidian/

@@ -1,0 +1,544 @@
+% !TEX TS-program = xelatexaque
+% !TEX encoding = UTF-8
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% SIMPLE-RESUME-CV
+%% <https://github.com/zachscrivena/simple-resume-cv>
+%% This is free and unencumbered software released into the
+%% public domain; see <http://unlicense.org> for details.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% INSTRUCTIONS FOR COMPILING THIS DOCUMENT ("CV.tex")
+%% TeX ---(XeLaTeX)---> PDF:
+%%
+%% Method 1: Use latexmk for fully automated document generation:
+%%   latexmk -xelatex "CV.tex"
+%%   (add the -pvc switch to automatically recompile on changes)
+%%
+%% Method 2: Use XeLaTeX directly:
+%%   xelatex "CV.tex"
+%%   (run multiple times to resolve cross-references if needed)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \documentclass[a4paper,10pt,oneside]{article}
+\documentclass[letterpaper,10pt,oneside]{article}
+\usepackage{multicol}
+\usepackage{amssymb}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% TYPESETTING OPTIONS.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\TypesetInNonStopMode}{1}
+\newcommand{\TypesetInDraftMode}{0}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% PREAMBLE.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{CV-Preamble.tex}
+
+% CV Info (to be customized).
+\newcommand{\CVAuthor}{Christian David Forero Pulido}
+\newcommand{\CVTitle}{CV de Christian David Forero Pulido}
+
+% PDF settings and properties.
+\hypersetup{
+pdftitle={\CVTitle},
+pdfauthor={\CVAuthor},
+pdfcreator={XeLaTeX},
+pdfproducer={},
+pdfkeywords={},
+pdfpagemode={},
+bookmarks=true,
+unicode=true,
+bookmarksopen=true,
+pdfstartview=FitH,
+pdfpagelayout=OneColumn,
+pdfpagemode=UseOutlines,
+hidelinks,
+breaklinks}
+
+% Shorthand.
+\newcommand{\CodeCommand}[1]{\mbox{\textbf{\textbackslash{#1}}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% ACTUAL DOCUMENT.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%%%%%%%%%%%%%%%
+% TITLE BLOCK %
+%%%%%%%%%%%%%%%
+
+
+\title{\CVAuthor}
+
+\begin{subtitle}
+\href{mailto:cforero48@gmail.com}
+{cforero48@gmail.com}
+% \,\SubBulletSymbol\,
+% Date of birth: (removed from the public version)
+\end{subtitle}%CAMBIAR FOTOOOOOO
+%    \begin{figure}[!h]
+%    \centering
+%		\includegraphics[width=20mm,scale=0.2]{photo_ChristianForero.JPG}
+%    \end{figure}
+
+
+\begin{body}
+
+%%%%%%%%%%%%%%%
+%% Educación %%
+%%%%%%%%%%%%%%%
+
+\section
+{Education}
+{Education}
+{PDF:Education}
+
+{\textbf{SISSA (Scuola Internazionale Superiore di Studi Avanzati)}},
+Trieste, Italy
+
+\GapNoBreak
+\BulletItem PhD (Geometry and Mathematical Physics). Advisor: Nicolò Sibilla. Coadvisor: Olivier Schiffmann.
+\hfill
+\DatestampYM{2023}{10} -- On going
+
+{\textbf{Université Paris-Saclay}},
+Orsay, France
+
+\GapNoBreak
+\BulletItem M2 AAG (Arithmetic Algebra and Geometry). Thesis : ``Hall algebras for toric monoid schemes over the field with one element". Advisor: Olivier Schiffmann Ph.D.
+\hfill
+\DatestampYM{2022}{09} -- \DatestampYM{2023}{09}
+
+{\textbf{Universidad de los Andes}},
+Bogotá D.C, Colombia
+
+\GapNoBreak
+\BulletItem Master of Science (M.Sc.) in Mathematics. Advisor: Paul Bressler Ph.D. %GPA: 4.88/5.00.
+\hfill
+\DatestampYM{2021}{01} -- \DatestampYM{2022}{05}
+
+\BulletItem
+Bachelor of Science (B.Sc.) in
+{Physics}. %Thesis : ``Topological properties of graphen". Advisor: Ferney Rodriguez, Quiroga Ph.D.
+\hfill
+\DatestampYMD{2017}{08}{15} --
+\DatestampYM{2022}{05}
+
+\BulletItem
+Bachelor of Science (B.Sc.) in
+{Mathematics}. Thesis : ``The Riemann-Roch Theorem after Toledo and Tong". Advisor: Paul Bressler Ph.D. %GPA: 4.04/5.00.
+\hfill
+\DatestampYMD{2017}{08} --
+\DatestampYM{2020}{12}
+
+\GapNoBreak
+
+\BigGap
+{\textbf{Colegio Calatrava}},
+Bogotá D.C, Colombia
+
+\GapNoBreak
+\BulletItem
+High school diploma.
+\hfill
+\DatestampYMD{2016}{06}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Reconocimientos Académicos %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section
+{Distinctions \& Awards}
+{Distinctions \& Awards}
+{Distinctions \& Awards}
+
+\Gap
+\BulletItem Scholarship awarded by the french embassy in Colombia 
+to students enrolled in a Master's program at a Colombian university, who wishes to carry out international mobility to study a Master in France. \null \hfill
+\DatestampYM{2022}{09}
+
+\Gap
+\BulletItem Full scholarship awarded by the math department of Universidad de los Andes to the best scores in the admission test to the Mathematics M.Sc. program. Bogotá D.C. 
+\null \hfill \DatestampYM{2021}{01}
+
+\Gap
+\BulletItem
+$5^{th}$ Place, International Physics Tournament. Warsaw, Poland.
+\hfill
+\DatestampYM{2021}{07}
+
+\Gap
+\BulletItem Scholarship QEE (Quiero Estudiar Escala) awarded by the Universidad de Los Andes for undergradueted studies (it covered 95\%). Universidad de los Andes. Bogotá D.C. \hfill
+\DatestampYM{2017}{07}
+
+\Gap
+\BulletItem
+Bronze Medal, International Physics Olympiad. Yogyakarta, Indonesia. 
+\hfill
+\DatestampYM{2017}{06}
+
+\Gap
+\BulletItem
+Silver Medal, American Science Olympiad. Barranquilla, Colombia.
+\hfill
+\DatestampYM{2016}{10}
+
+\Gap
+\BulletItem
+Honorific Mention, International Physics Olympiad. Zurich, Switzerland. 
+\hfill
+\DatestampYM{2016}{06}
+
+\BulletItem
+Bronze Medal, Iberoamerica Physics Olympiad. Cochabamba, Bolivia.
+\hfill
+\DatestampYM{2015}{09}
+
+\Gap
+\BulletItem
+$3^{th}$ place, XXXI Undergraduate Colombian Physics Olympiad. Universidad Antonio Nariño. Bogotá D.C.
+\hfill
+\DatestampYM{2015}{05}
+
+\Gap
+\BulletItem
+$4^{th}$ place, XXI Undergraduate Colombian Science Olympiad. Universidad Antonio Nariño. Bogotá D.C.
+\hfill
+\DatestampYM{2014}{05}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Publicaciones %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section
+{Publications}
+{Publications}
+{PDF:Publications}
+
+%%% Esperemos poner en arxiv el projecto con Paolo
+
+\BulletItem
+Dynamics of a round object moving along curved surfaced with friction (with Gabriel Mejía, José Betancourt, Nicolás Avilán, Ferney Rodriguez, Luís Quiroga and
+Niel Johnson).
+{\textbf{American Journal of Physics}} 88, 229 (2020) pp 228-237.\hfill
+\DatestampY{03/}{2020}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%Congresos y Escuelas %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section
+{Shools
+\& \newline Conferences}
+{Shools\& Conferences}
+{PDF:ProfessionalAffiliationsActivities}
+%Faltan los de Roma, ICTP (tropical) el de luxemburgo (no se donde poner que fui alla a colaborar en un projecto). Del futuro  Pisa en Junio y EPFL julio agosto.
+
+{\textbf{	
+Geometric Representation Theory, the P=W conjecture}}, Oberwolfach, Germany.
+
+\GapNoBreak
+\BulletItem
+Attendance. 
+\hfill
+\DatestampYM{2023}{09}
+
+{\textbf{	
+Categorified Enumerative Geometry and Representation Theory}}, Bernoulli Center, Lausanne.
+
+\GapNoBreak
+\BulletItem
+Attendance. 
+\hfill
+\DatestampYM{2023}{09}
+
+\Gap
+{\textbf{Vertex Algebras and Representation Theory}}, CIRM, Marseille, France.
+\GapNoBreak
+\BulletItem
+Attendance. 
+\hfill
+\DatestampYM{2022}{06}
+
+\Gap
+{\textbf{Short course: ``Introduction to Vertex Algebras" and ``Arc Spaces and Vertex Algebras"}}, IMPA, Rio de Janeiro, Brasil.
+\GapNoBreak
+\BulletItem
+Attendance. 
+\hfill
+\DatestampYM{2022}{03} - \DatestampYM{2022}{04}
+
+\Gap
+{\textbf{School on Representation theory, Vertex and Chiral Algebras}}, IMPA, Rio de Janeiro, Brasil.
+\GapNoBreak
+\BulletItem
+Attendance. 
+\hfill
+\DatestampYM{2022}{03}
+
+\Gap
+{\textbf{International Workshop on Representation theory, Vertex and Chiral Algebras}}, IMPA, Rio de Janeiro, Brasil.
+\GapNoBreak
+\BulletItem
+Attendance. 
+\hfill
+\DatestampYM{2022}{03}
+
+\Gap
+{\textbf{School of Poisson Geometry}}, IMPA, Rio de Janeiro, Rio de Janeiro, Brasil.
+
+\GapNoBreak
+\BulletItem
+Attendance.
+\hfill
+\DatestampYM{2019}{12} 
+
+\Gap
+{\textbf{International Conference on Poisson Geometry}}, IMPA, Rio de Janeiro, Rio de Janeiro, Brasil.
+
+\GapNoBreak
+\BulletItem
+Attendance.
+\hfill
+\DatestampYM{2019}{12}
+
+\Gap
+{\textbf{Summer Research Institute - Geometry and Theoretical Physics}},
+ Villa de Leyva, Boyacá, Colombia.
+
+\GapNoBreak
+\BulletItem
+Attendance.
+\hfill
+\DatestampYM{2019}{7} 
+
+\Gap
+{\textbf{XX Semana de la Física}},
+Univeridad Distrital Francisco José de Caldas, Bogotá D.C, Colombia.
+
+\GapNoBreak
+\BulletItem
+Contributed talk: ``Olimpiadas colombianas como una forma distinta de enseñanza y motivación
+para la física".
+\hfill
+\DatestampYM{2019}{09}
+
+%\Gap
+%{\textbf{Intensive French Course}}, Bogotá D.C., Colombia.
+%\GapNoBreak
+%\BulletItem
+%Alliance Française 
+%\hfill
+%\DatestampYM{2021}{12} -- Ongoing
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%Cursos y Seminarios %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section
+{Seminars}
+{Seminars}
+{PDF:ProfessionalAffiliationsActivities}
+\Gap
+{\textbf{Participation in following seminars:}}
+
+\GapNoBreak
+\BulletItem 3D Mirrow Symmetry and Elliptic Cohomology (Organized by N. Sibilla and P. Tomasini)
+\hfill
+\DatestampYMD{2023}{10} --
+Ongoing 
+
+\GapNoBreak
+\BulletItem SISSA Algebraic Geometry Seminar (Organized by professsor A. Ricolfi and B. Fantechi at SISSA)
+\hfill
+\DatestampYMD{2023}{10} --
+Ongoing 
+
+\GapNoBreak
+\BulletItem Topics in Differential Geometry (Organized by professsor P. Bressler at U. de Los Andes)
+\hfill
+\DatestampYMD{2020}{01} --
+Ongoing 
+
+\GapNoBreak
+\BulletItem Geometric Langlands Program (Organized by me, J. De la Cruz and professsor X. Caicedo at
+U. de Los Andes)
+\hfill
+\DatestampYMD{2021}{06} --
+\DatestampYM{2021}{12} 
+
+\GapNoBreak
+\BulletItem Lie Algebroids in Geometry, Topology and Dynamics (Organized by professsor A. Cardona at
+U. de Los Andes)
+\hfill
+\DatestampYMD{2021}{01} --
+\DatestampYM{2021}{12}
+
+\GapNoBreak
+\BulletItem Intersection Theory (Organized by professsor J. Rau at
+U. de Los Andes)
+\hfill
+\DatestampYMD{2020}{07} --
+\DatestampYM{2020}{12}
+
+\GapNoBreak
+\BulletItem Applied Topology (Organized by professsor A. Ángel and M. Velásquez at U. Javeriana)
+\hfill
+\DatestampYMD{2020}{07} --
+\DatestampYM{2020}{11}
+
+\GapNoBreak
+\BulletItem The Yang-Mills Equations over Riemann Surfaces (Organized by professsor A. Cardona at U. de Los Andes)
+\hfill
+\DatestampYMD{2020}{01} --
+\DatestampYM{2020}{06}
+
+\GapNoBreak
+\BulletItem Modular Forms and Number Theory (Organized by professsor X. Caicedo at U. de Los Andes)
+\hfill
+\DatestampYMD{2020}{01} --
+\DatestampYM{2020}{06}
+
+\GapNoBreak
+\BulletItem Geometric Analysis (Organized by professsor A. Cardona at U. de Los Andes)
+\hfill
+\DatestampYMD{2019}{07} --
+\DatestampYM{2019}{12}
+
+%\Gap
+%{\textbf{Graduate Courses taken:}}
+%\begin{multicols}{3}
+%\begin{itemize}
+% \item Intro. to Dynamical Systems
+% \item Riemannian Geometry
+% \item Commutative Algebra
+% \item Spectral Theory of Operators
+% \item Lie Groups
+% \item Algebraic Geometry
+% \item Algebraic Topology
+% \item Fiber Bundles
+% \item Toric Varieties
+% \item Tropical Geometry
+% \item Complex Geometry
+% \item Tensor Algebras
+% \item Analytic Number Theory
+% \item Vertex Algebras and Algebraic Curves
+% \item Non abelian Hodge Theory
+% \item Schemes and Cohomology
+% \item Algebraic Number Theory
+% \item Lie algebras, Vertex algebras and applications
+% \item Introduction to Homological algebra
+% \item Intersection Theory
+% \item 3D mirror symmetry and elliptic cohomology
+%\end{itemize}
+%\end{multicols}
+
+
+%%%%%%%%%%%%%
+%% Idiomas %%
+%%%%%%%%%%%%%
+
+\section
+{Languages}
+{Languages}
+{PDF:Languages}
+
+\BulletItem
+Spanish: Mother language.
+
+\GapNoBreak
+\BulletItem
+English: Fluent. 104/120 in TOEFL iBT test. 
+
+\GapNoBreak
+\BulletItem
+French: Intermediate. Intensive French Course, Alliance Française, Bogotá D.C., Colombia.
+\hfill
+\DatestampYM{2021}{12} -- \DatestampYM{2022}{08}.
+
+\GapNoBreak
+\BulletItem
+Italian: Intermediate.
+
+\GapNoBreak
+\BulletItem
+German: Elementary. 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%MATLAB
+%% Experiencia Laboral %%
+%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section
+{Work\newline
+Experience}
+{Work Experience}
+{PDF:WorkExperience}
+
+%{\textbf{ICTP}}, Trieste, Italy -- LAS clases de algebra conmutativa
+
+{\textbf{Universidad de los Andes}}, Bogotá D.C, Colombia
+
+\GapNoBreak
+\BulletItem
+Teacher Assistant: Pre-calculus, Differential Calculus, Linear Algebra and Vector Calculus for Economists and Vector Calculus.
+\BulletItem
+Graduate Teaching Assistant: Running the exercise sessions for the Linear Algebra, Differential Calculus, Integral Calculus, Multivariable Calculus and Calculus 3 and Linear Algebra (for Economists and Business Administrators) courses.
+\hfill
+\DatestampYM{2021}{01} -- \DatestampYM{2022}{05}  
+
+\BulletItem Graduate Research Assistant: Participation on research project called ``Riemann-Roch Theorem as an index theorem in generalized geometry'' with professor A. Cardona.
+\hfill
+\DatestampYM{2021}{06} -- \DatestampYM{2021}{08} 
+\BulletItem Tutoring at University specialized Centers: Tutoring students from the university in topics of mathematics, physics and chemistry, the names of each specialized center is Pentágono, Clínica de Problemas and Hexágono, respectively. 
+\hfill
+\DatestampYM{2017}{06} -- \DatestampYM{2022}{05}
+
+{\textbf{Universidad Antonio Nariño}}, Bogotá D.C, Colombia
+\GapNoBreak
+\BulletItem Teacher at Colombian Physics Olympiad: Teaching topics in experimental and theoretical physics, and problem solving strategies for Olympiads. 
+\hfill
+\DatestampYM{2017}{08} -- \DatestampYM{2017}{09}
+
+%%%%%%%%%%%%
+%% Lenguajes de Programación %%
+%%%%%%%%%%%%
+
+
+\section
+{References}
+{References}
+{References}
+
+\BulletItem Nicolò Sibilla, nsibilla@sissa.it, SISSA
+
+\BulletItem Ugo Bruzzo, ubruzzo@sissa.it, SISSA.
+
+\BulletItem Olivier Schiffmann, olivier.schiffmann@universite-paris-saclay.fr, Paris Saclay.
+
+\BulletItem Paul Bressler, p.bressler@uniandes.edu.co, Universidad de Los Andes.
+
+%\BulletItem Alexander Cardona, a.cardona@uniandes.edu.co, Asociated Professor, Universidad de Los Andes.
+%
+%\BulletItem Mauricio Velasco, m.velasco@uniandes.edu.co, Asociated Professor, Universidad de Los Andes.
+%
+%\BulletItem Andr\'es \'Angel, a.angel@uniandes.edu.co, Asociated Professor, Universidad de Los Andes.
+
+\section
+{Programming Languages}
+{Programming Languages}
+{Programming Languages}
+
+{\LaTeX}, MATLAB, C++, JAVA, Julia, SageMath, Python.
+
+
+
+\end{body}
+\label{LastPage}~
+\end{document}

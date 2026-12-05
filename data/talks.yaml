@@ -1,0 +1,32 @@
+# TODO (Christian): add recent talks, the poster and the seminar you organize at SISSA.
+talks:
+  - title: "Olimpiadas colombianas como una forma distinta de enseñanza y motivación para la física"
+    event: "XX Semana de la Física, Universidad Distrital Francisco José de Caldas"
+    place: "Bogotá, Colombia"
+    date: "2019-09"
+    kind: "Contributed talk"
+
+posters: []
+
+organization:
+  - what: "Learning seminar on the Geometric Langlands Program (with J. De la Cruz and X. Caicedo)"
+    where: "Universidad de los Andes"
+    dates: "2021"
+
+teaching:
+  - institution: "Universidad de los Andes"
+    items:
+      - role: "Graduate teaching assistant"
+        courses: "Exercise sessions for Linear Algebra, Differential, Integral and Multivariable Calculus, Calculus 3, and Linear Algebra for Economics and Business."
+        dates: "2021 – 2022"
+      - role: "Teaching assistant"
+        courses: "Pre-calculus, Differential Calculus, Linear Algebra and Vector Calculus for Economists, Vector Calculus."
+        dates: "2017 – 2022"
+      - role: "Tutor"
+        courses: "Mathematics, physics and chemistry tutoring centres (Pentágono, Clínica de Problemas, Hexágono)."
+        dates: "2017 – 2022"
+  - institution: "Universidad Antonio Nariño"
+    items:
+      - role: "Instructor, Colombian Physics Olympiad"
+        courses: "Experimental and theoretical physics and problem solving."
+        dates: "2017"

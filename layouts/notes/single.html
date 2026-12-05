@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="note-layout{{ if .Params.toc | default true }}{{ if gt (len .TableOfContents) 40 }} has-toc{{ end }}{{ end }}">
+<article class="page note">
+  <p class="crumb"><a href="{{ "notes/" | relURL }}">Notes</a>{{ with .Params.topic }} · {{ . }}{{ end }}</p>
+  <h1>{{ .Title }}</h1>
+  <p class="meta">{{ .Date.Format "2 January 2006" }}{{ if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }} · updated {{ .Lastmod.Format "2 January 2006" }}{{ end }}
+    {{ with .Params.pdf }} · <a href="{{ . | relURL }}">PDF</a>{{ end }}</p>
+  <div class="prose">{{ partial "wikilinks.html" (dict "html" .Content "page" .) | safeHTML }}</div>
+
+  {{ $self := . }}
+  {{ $backlinks := slice }}
+  {{ range where site.RegularPages "Section" "notes" }}
+    {{ if and (ne .RelPermalink $self.RelPermalink) (or (in (lower .RawContent) (printf "[[%s" (lower $self.Title))) (and $self.File (in (lower .RawContent) (printf "[[%s" (lower $self.File.ContentBaseName))))) }}{{ $backlinks = $backlinks | append . }}{{ end }}
+  {{ end }}
+  {{ $related := where (where site.RegularPages "Section" "notes") "Params.topic" .Params.topic }}
+  {{ $related = where $related "RelPermalink" "!=" .RelPermalink }}
+  {{ if or $backlinks $related }}
+  <footer class="note-foot">
+    {{ with $backlinks }}<div><h2 class="small-head">Linked from</h2><ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul></div>{{ end }}
+    {{ with $related }}<div><h2 class="small-head">Related notes</h2><ul>{{ range first 5 . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul></div>{{ end }}
+  </footer>
+  {{ end }}
+</article>
+{{ if gt (len .TableOfContents) 40 }}<aside class="toc"><p class="small-head">Contents</p>{{ .TableOfContents }}</aside>{{ end }}
+</div>
+{{ end }}

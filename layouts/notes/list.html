@@ -1,0 +1,30 @@
+{{ define "main" }}
+<article class="page">
+  <h1>{{ .Title }}</h1>
+  <div class="prose lead">{{ .Content }}</div>
+
+  {{ $pinned := where .RegularPages "Params.pinned" true }}
+  {{ with $pinned }}
+  <ul class="entry-list pinned">{{ range . }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }} <span class="meta">— {{ . }}</span>{{ end }}</li>
+  {{ end }}</ul>{{ end }}
+
+  {{ $notes := where .RegularPages "Params.pinned" "!=" true }}
+  {{ range site.Params.noteTopics }}
+    {{ $topic := . }}
+    {{ $inTopic := where $notes "Params.topic" $topic }}
+    {{ with $inTopic }}
+    <section class="topic">
+      <h2>{{ $topic }}</h2>
+      <ul class="entry-list">{{ range .ByDate.Reverse }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.format }} <span class="tag">{{ . }}</span>{{ end }}
+          <span class="meta">{{ .Date.Format "Jan 2006" }}{{ with .Description }} — {{ . }}{{ end }}</span></li>
+      {{ end }}</ul>
+    </section>
+    {{ end }}
+  {{ end }}
+  {{ $others := slice }}{{ range $notes }}{{ if not (in site.Params.noteTopics .Params.topic) }}{{ $others = $others | append . }}{{ end }}{{ end }}
+  {{ with $others }}<section class="topic"><h2>Other</h2><ul class="entry-list">{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="meta">{{ .Date.Format "Jan 2006" }}</span></li>{{ end }}</ul></section>{{ end }}
+  {{ if not $notes }}<p class="empty">The first notes are on their way.</p>{{ end }}
+</article>
+{{ end }}

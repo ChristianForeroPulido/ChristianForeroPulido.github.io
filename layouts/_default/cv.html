@@ -1,0 +1,54 @@
+{{ define "main" }}
+{{ $c := site.Data.cv }}{{ $r := site.Data.research }}{{ $t := site.Data.talks }}
+<article class="page cv">
+  <div class="cv-head">
+    <h1>Curriculum Vitae</h1>
+    <a class="button" href="{{ site.Params.cvPDF | relURL }}">Download PDF</a>
+  </div>
+
+  <h2>Research interests</h2>
+  <p>{{ $c.interests }}</p>
+
+  <h2>Education</h2>
+  {{ range $c.education }}
+    <h3>{{ .institution }} <span class="meta">· {{ .place }}</span></h3>
+    <ul class="rows">{{ range .items }}
+      <li><span class="row-main"><span class="row-title">{{ .degree }}</span>{{ with .detail }}<br><span class="meta">{{ . }}</span>{{ end }}</span><span class="row-date">{{ .dates }}</span></li>
+    {{ end }}</ul>
+  {{ end }}
+
+  <h2>Publications and preprints</h2>
+  <ul class="rows">
+    {{ range $r.preprints }}<li><span class="row-main"><span class="row-title">{{ .title }}</span><br><span class="meta">{{ .authors }} · arXiv:{{ .arxiv }}</span></span><span class="row-date">{{ .year }}</span></li>{{ end }}
+    {{ range $r.publications }}<li><span class="row-main"><span class="row-title">{{ .title }}</span><br><span class="meta">{{ .authors }} · {{ .journal }}</span></span><span class="row-date">{{ .year }}</span></li>{{ end }}
+    {{ range $r.other_publications }}<li><span class="row-main"><span class="row-title">{{ .title }}</span><br><span class="meta">{{ .authors }} · {{ .journal }}</span></span><span class="row-date">{{ .year }}</span></li>{{ end }}
+  </ul>
+
+  {{ with $t.talks }}<h2>Talks</h2>
+  <ul class="rows">{{ range . }}<li><span class="row-main">{{ .title }}<br><span class="meta">{{ .event }}, {{ .place }}</span></span><span class="row-date">{{ .date }}</span></li>{{ end }}</ul>{{ end }}
+
+  <h2>Awards and distinctions</h2>
+  <ul class="rows">{{ range $c.awards }}<li><span class="row-main">{{ .what }}</span><span class="row-date">{{ .dates }}</span></li>{{ end }}</ul>
+
+  {{ with $c.research_experience }}<h2>Research experience</h2>
+  <ul class="rows">{{ range . }}<li><span class="row-main">{{ .what }}</span><span class="row-date">{{ .dates }}</span></li>{{ end }}</ul>{{ end }}
+
+  <h2>Teaching</h2>
+  <ul class="rows">{{ range $t.teaching }}{{ $inst := .institution }}{{ range .items }}<li><span class="row-main">{{ .role }}, {{ $inst }}<br><span class="meta">{{ .courses }}</span></span><span class="row-date">{{ .dates }}</span></li>{{ end }}{{ end }}</ul>
+
+  {{ with $t.organization }}<h2>Organization</h2>
+  <ul class="rows">{{ range . }}<li><span class="row-main">{{ .what }}, {{ .where }}</span><span class="row-date">{{ .dates }}</span></li>{{ end }}</ul>{{ end }}
+
+  <h2>Schools and conferences</h2>
+  <ul class="rows">{{ range $c.schools }}<li><span class="row-main">{{ .name }}<br><span class="meta">{{ .place }}</span></span><span class="row-date">{{ .dates }}</span></li>{{ end }}</ul>
+
+  <h2>Languages</h2>
+  <p>{{ delimit $c.languages ", " }}.</p>
+
+  <h2>Computing</h2>
+  <p>{{ $c.computing }}</p>
+
+  <h2>References</h2>
+  <ul class="refs">{{ range $c.references }}<li>{{ .name }}, {{ .where }}</li>{{ end }}</ul>
+</article>
+{{ end }}

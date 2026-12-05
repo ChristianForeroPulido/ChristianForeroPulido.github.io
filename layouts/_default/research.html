@@ -1,0 +1,14 @@
+{{ define "main" }}
+{{ $r := site.Data.research }}
+<article class="page">
+  <h1>Research</h1>
+  <p class="lead">{{ $r.summary }}</p>
+  <p class="meta">Interests: {{ site.Data.cv.interests }}</p>
+
+  {{ with $r.preprints }}<h2>Preprints</h2>{{ partial "paperlist.html" . }}{{ end }}
+  {{ with $r.publications }}<h2>Publications</h2>{{ partial "paperlist.html" . }}{{ end }}
+  {{ with $r.other_publications }}<h2>{{ if $r.publications }}Other publications{{ else }}Publications{{ end }}</h2>
+    <p class="meta">From my undergraduate work in physics.</p>{{ partial "paperlist.html" . }}{{ end }}
+  {{ with $r.in_preparation }}<h2>In preparation</h2>{{ partial "paperlist.html" . }}{{ end }}
+</article>
+{{ end }}

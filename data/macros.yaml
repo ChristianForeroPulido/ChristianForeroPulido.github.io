@@ -1,0 +1,9 @@
+# LaTeX macros available on every page (same idea as \newcommand).
+# Keep in sync with the macros you use in Obsidian.
+"\\Spec": "\\operatorname{Spec}"
+"\\Hom": "\\operatorname{Hom}"
+"\\Map": "\\operatorname{Map}"
+"\\QCoh": "\\operatorname{QCoh}"
+"\\Perf": "\\operatorname{Perf}"
+"\\HH": "\\operatorname{HH}"
+"\\Cat": "\\mathrm{Cat}_\\infty"

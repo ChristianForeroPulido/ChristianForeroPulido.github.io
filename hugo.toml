@@ -1,0 +1,58 @@
+baseURL = "https://christianforeropulido.github.io/"
+title = "Christian Forero"
+languageCode = "en"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  fullName = "Christian David Forero Pulido"
+  position = "PhD student in Geometry and Mathematical Physics"
+  institution = "SISSA, Trieste"
+  email = "cforero48@gmail.com"
+  github = "https://github.com/ChristianForeroPulido"
+  arxiv = ""      # e.g. "https://arxiv.org/a/forero_c_1" once the first preprint is out
+  orcid = ""
+  cvPDF = "cv.pdf"
+  # Topics shown on the Notes page, in this order. A topic with no notes is hidden.
+  noteTopics = ["Hochschild cohomology", "Stable envelopes", "Critical cohomology"]
+
+[menus]
+  [[menus.main]]
+    name = "Research"
+    pageRef = "/research"
+    weight = 10
+  [[menus.main]]
+    name = "Talks & Teaching"
+    pageRef = "/talks"
+    weight = 20
+  [[menus.main]]
+    name = "Notes"
+    pageRef = "/notes"
+    weight = 30
+  [[menus.main]]
+    name = "Writing"
+    pageRef = "/writing"
+    weight = 40
+  [[menus.main]]
+    name = "CV"
+    pageRef = "/cv"
+    weight = 50
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [["\\[", "\\]"], ["$$", "$$"]]
+          inline = [["\\(", "\\)"], ["$", "$"]]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML"]

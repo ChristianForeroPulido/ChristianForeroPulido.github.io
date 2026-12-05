@@ -1,0 +1,91 @@
+# Single source for the CV page. Dates: "YYYY-MM" or text.
+# TODO (Christian): this was copied from the 2024 LaTeX CV — add the last two years.
+
+interests: "Derived algebraic geometry, higher categories, geometric representation theory (Hall algebras, stable envelopes)."
+
+education:
+  - institution: "SISSA (Scuola Internazionale Superiore di Studi Avanzati)"
+    place: "Trieste, Italy"
+    items:
+      - degree: "PhD in Geometry and Mathematical Physics"
+        detail: "Advisor: Nicolò Sibilla. Co-advisor: Olivier Schiffmann."
+        dates: "2023 – present"
+  - institution: "Université Paris-Saclay"
+    place: "Orsay, France"
+    items:
+      - degree: "M2 AAG (Arithmetic, Algebra and Geometry)"
+        detail: "Thesis: “Hall algebras for toric monoid schemes over the field with one element”. Advisor: Olivier Schiffmann."
+        dates: "2022 – 2023"
+  - institution: "Universidad de los Andes"
+    place: "Bogotá, Colombia"
+    items:
+      - degree: "M.Sc. in Mathematics"
+        detail: "Advisor: Paul Bressler."
+        dates: "2021 – 2022"
+      - degree: "B.Sc. in Mathematics"
+        detail: "Thesis: “The Riemann–Roch theorem after Toledo and Tong”. Advisor: Paul Bressler."
+        dates: "2017 – 2020"
+      - degree: "B.Sc. in Physics"
+        detail: ""
+        dates: "2017 – 2022"
+
+awards:
+  - what: "Scholarship of the French Embassy in Colombia for a Master's in France"
+    dates: "2022"
+  - what: "Full scholarship, M.Sc. in Mathematics (best admission scores), Universidad de los Andes"
+    dates: "2021"
+  - what: "5th place, International Physics Tournament, Warsaw, Poland"
+    dates: "2021"
+  - what: "QEE (Quiero Estudiar Escala) scholarship, 95% tuition, for undergraduate studies, Universidad de los Andes"
+    dates: "2017"
+  - what: "Bronze Medal, International Physics Olympiad, Yogyakarta, Indonesia"
+    dates: "2017"
+  - what: "Silver Medal, American Science Olympiad, Barranquilla, Colombia"
+    dates: "2016"
+  - what: "Honourable Mention, International Physics Olympiad, Zurich, Switzerland"
+    dates: "2016"
+  - what: "Bronze Medal, Ibero-American Physics Olympiad, Cochabamba, Bolivia"
+    dates: "2015"
+
+schools:
+  - name: "Geometric Representation Theory, the P=W conjecture"
+    place: "Oberwolfach, Germany"
+    dates: "2023-09"
+  - name: "Categorified Enumerative Geometry and Representation Theory"
+    place: "Bernoulli Center, Lausanne, Switzerland"
+    dates: "2023-09"
+  - name: "Vertex Algebras and Representation Theory"
+    place: "CIRM, Marseille, France"
+    dates: "2022-06"
+  - name: "School and Workshop on Representation Theory, Vertex and Chiral Algebras"
+    place: "IMPA, Rio de Janeiro, Brazil"
+    dates: "2022-03"
+  - name: "School and Conference on Poisson Geometry"
+    place: "IMPA, Rio de Janeiro, Brazil"
+    dates: "2019-12"
+  - name: "Summer Research Institute: Geometry and Theoretical Physics"
+    place: "Villa de Leyva, Colombia"
+    dates: "2019-07"
+
+research_experience:
+  - what: "Graduate research assistant, project “Riemann–Roch theorem as an index theorem in generalized geometry” with A. Cardona, Universidad de los Andes"
+    dates: "2021"
+
+languages:
+  - "Spanish (native)"
+  - "English (fluent; TOEFL iBT 104/120)"
+  - "French (intermediate)"
+  - "Italian (intermediate)"
+  - "German (elementary)"
+
+computing: "LaTeX, Python, SageMath, Julia, C++, Java, MATLAB."
+
+references:
+  - name: "Nicolò Sibilla"
+    where: "SISSA"
+  - name: "Olivier Schiffmann"
+    where: "Université Paris-Saclay"
+  - name: "Ugo Bruzzo"
+    where: "SISSA"
+  - name: "Paul Bressler"
+    where: "Universidad de los Andes"

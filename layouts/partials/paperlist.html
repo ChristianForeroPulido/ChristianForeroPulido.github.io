@@ -1,0 +1,13 @@
+  <ol class="papers">
+    {{ range . }}
+    <li class="paper">
+      <p class="paper-title">{{ .title }}</p>
+      <p class="paper-meta">{{ with .authors }}{{ . }}{{ end }}{{ with .journal }}<br><em>{{ . }}</em>{{ end }}{{ with .status }}<br>{{ . }}{{ end }}</p>
+      <p class="paper-links">
+        {{ with .arxiv }}<a href="https://arxiv.org/abs/{{ . }}">arXiv:{{ . }}</a> <a href="https://arxiv.org/pdf/{{ . }}">PDF</a>{{ end }}
+        {{ with .url }}<a href="{{ . }}">Journal</a>{{ end }}
+      </p>
+      {{ with .abstract }}<details class="abstract"><summary>Abstract</summary><p>{{ . | markdownify }}</p></details>{{ end }}
+    </li>
+    {{ end }}
+  </ol>

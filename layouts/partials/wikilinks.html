@@ -1,0 +1,25 @@
+{{- /* Turn Obsidian [[Note]] / [[Note|text]] / [[Note#Heading]] into links. Input: dict "html" "page". */ -}}
+{{- $html := .html -}}
+{{- $pages := where site.RegularPages "Section" "in" (slice "notes" "writing") -}}
+{{- range (findRE `\[\[[^\]\n]+\]\]` $html | uniq) -}}
+  {{- $inner := strings.TrimSuffix "]]" (strings.TrimPrefix "[[" .) -}}
+  {{- $parts := split $inner "|" -}}
+  {{- $target := index $parts 0 -}}
+  {{- $text := cond (gt (len $parts) 1) (index $parts 1) $target -}}
+  {{- $anchor := "" -}}
+  {{- if in $target "#" -}}{{- $tp := split $target "#" -}}{{- $target = index $tp 0 -}}{{- $anchor = printf "#%s" (index $tp 1 | anchorize) -}}{{- end -}}
+  {{- $found := false -}}
+  {{- range $pages -}}
+    {{- if and (not $found) (or (eq (lower .Title) (lower $target)) (and .File (eq (lower .File.ContentBaseName) (lower $target)))) -}}
+      {{- $found = . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $repl := "" -}}
+  {{- with $found -}}
+    {{- $repl = printf `<a class="wikilink" href="%s%s">%s</a>` .RelPermalink $anchor $text -}}
+  {{- else -}}
+    {{- $repl = printf `<span class="wikilink-missing" title="Not published yet">%s</span>` $text -}}
+  {{- end -}}
+  {{- $html = replace $html . $repl -}}
+{{- end -}}
+{{- return $html -}}

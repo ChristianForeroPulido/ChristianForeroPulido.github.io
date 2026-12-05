@@ -1,0 +1,28 @@
+# Research page. Order on the page: preprints, publications, in preparation.
+summary: >-
+  My research uses derived algebraic geometry and higher category theory to
+  construct Hochschild-type cohomology theories that emulate complex K-theory,
+  (periodized) singular cohomology and elliptic cohomology. The aim is to apply
+  them to geometric representation theory, in particular to Hall algebras and
+  stable envelopes.
+
+preprints: []
+#  - title: "Title of the preprint"
+#    authors: "with A. Coauthor"
+#    arxiv: "2512.xxxxx"
+#    year: 2026
+#    abstract: "Abstract text."
+
+publications: []
+
+other_publications:
+  - title: "Dynamics of a round object moving along curved surfaces with friction"
+    authors: "with G. Mejía, J. Betancourt, N. Avilán, F. Rodríguez, L. Quiroga and N. Johnson"
+    journal: "American Journal of Physics 88 (2020), 228–237"
+    url: ""
+    year: 2020
+    abstract: ""
+
+in_preparation: []
+#  - title: "Working title"
+#    authors: "with P. Coauthor"

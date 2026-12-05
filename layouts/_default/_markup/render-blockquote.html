@@ -1,0 +1,18 @@
+{{- /* Obsidian callouts: > [!theorem] Title, > [!definition], > [!proof] ... */ -}}
+{{- $numbered := slice "theorem" "proposition" "lemma" "corollary" "definition" "example" "remark" "conjecture" "construction" -}}
+{{- if eq .Type "alert" -}}
+  {{- $kind := lower .AlertType -}}
+  {{- $label := $kind | humanize -}}
+  {{- $num := "" -}}
+  {{- if in $numbered $kind -}}
+    {{- $n := add (or (.Page.Store.Get "envCounter") 0) 1 -}}
+    {{- .Page.Store.Set "envCounter" $n -}}
+    {{- $num = printf " %d" $n -}}
+  {{- end -}}
+  <div class="env env-{{ $kind }}">
+    <p class="env-head"><span class="env-label">{{ $label }}{{ $num }}</span>{{ with .AlertTitle }} <span class="env-title">({{ . }})</span>{{ end }}{{ if ne $kind "proof" }}.{{ end }}</p>
+    <div class="env-body">{{ .Text }}</div>
+  </div>
+{{- else -}}
+  <blockquote>{{ .Text }}</blockquote>
+{{- end -}}
