@@ -1,10 +1,11 @@
 # Research page. Order on the page: preprints, publications, in preparation.
 summary: >-
-  My research uses derived algebraic geometry and higher category theory to
-  construct Hochschild-type cohomology theories that emulate complex K-theory,
-  (periodized) singular cohomology and elliptic cohomology. The aim is to apply
-  them to geometric representation theory, in particular to Hall algebras and
-  stable envelopes.
+  My research uses derived geometry to build Hochschild-type homology
+  theories that behave like periodized singular cohomology, complex K-theory,
+  elliptic cohomology and TMF, and a smooth projective variety over the complex
+  number completely recover each kind of cohomology of the analytification.
+  I intend to use this framework in geometric representation theory, in
+  particular to Hall algebras and stable envelopes.
 
 preprints: []
 #  - title: "Title of the preprint"
